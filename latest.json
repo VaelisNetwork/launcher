@@ -1,0 +1,13 @@
+{
+  "version": "1.15.30",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.30/Vaelis-Network-Launcher.exe",
+  "sha256": "e25f82db198757840d18747f0a0cf81f55d1dcd0b0f07f9e417771a1187a8cec",
+  "size": 136298845,
+  "notes": "Honed gear no longer floods your pack, the launcher now lives at its new home, and safer file checks.",
+  "publishedAt": "2026-12-09",
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "vaelis-1aecc7eda654",
+    "sig": "DK+wTaDVFuhrQMFYiwLTaYLH0wFJ7by3h8QrFQtwltnYlfiIHXnP8x3Oza8F1dOHo2gD3or//1NpFwwb2j8FDg=="
+  }
+}
