@@ -1,0 +1,38 @@
+# Publishes a launcher release as the Actions bot, so no personal account shows on the release page.
+# To release: push an orphan branch named stage/vX.Y.Z holding
+#   release.json  {"version": "X.Y.Z", "sha256": "<exe sha256>", "notes": "<markdown>"}
+#   parts/launcher.exe.part00, part01, ...   (the exe split into pieces under 95 MB)
+# The workflow joins the parts, checks the sha256, creates release vX.Y.Z with Vaelis-Network-Launcher.exe,
+# then deletes the stage branch.
+name: release
+on:
+  push:
+    branches: ['stage/v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts and check sha256
+        run: |
+          set -euo pipefail
+          v=$(jq -r .version release.json); want=$(jq -r .sha256 release.json)
+          [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version"; exit 1; }
+          [[ "refs/heads/stage/v$v" == "$GITHUB_REF" ]] || { echo "branch does not match version"; exit 1; }
+          cat $(ls parts/launcher.exe.part* | sort) > Vaelis-Network-Launcher.exe
+          got=$(sha256sum Vaelis-Network-Launcher.exe | cut -d' ' -f1)
+          [[ "$got" == "$want" ]] || { echo "sha256 mismatch: $got"; exit 1; }
+          jq -r .notes release.json > notes.md
+          echo "VERSION=$v" >> "$GITHUB_ENV"
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" Vaelis-Network-Launcher.exe --repo "$GITHUB_REPOSITORY" \
+            --title "Vaelis Network Launcher $VERSION" --notes-file notes.md --target main --latest
+      - name: Remove stage branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/stage/v$VERSION"
