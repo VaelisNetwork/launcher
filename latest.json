@@ -1,13 +1,13 @@
 {
-  "version": "1.15.38",
-  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.38/Vaelis-Network-Launcher.exe",
-  "sha256": "ddf4f65a647424073aca08c8aa2ddaf1327c90bf5d4136819bbcb4ebccc3f865",
-  "size": 136431696,
-  "notes": "Real item pictures in your pack, the Marks of Trial at the Waystone, the Book of Paths mastery line, a new lobby menu, and menu clicks no longer crash the game.",
-  "publishedAt": "2026-12-10",
+  "version": "1.15.54",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.54/Vaelis-Network-Launcher.exe",
+  "sha256": "b8e84728ab18e60f48e5b451d3ddd26ed8fa4498b082465316b59e14055bed61",
+  "size": 151915739,
+  "notes": "Community Shaders is required. Let shader compilation finish before entering Vaelis. If you skip it, restart Skyrim and wait for the progress bar to finish. Hall music now starts after loading with Forgotten Vale. The training dummy’s idle rattle is muted while hits remain audible. This update keeps the Aurora Hall and load-order protection.",
+  "publishedAt": "2026-12-16",
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "QhK+hhdpxk4+sNPo34NZebTnx6YFUOncipzO5L4nyQCc/BnbAH1NipJoW68ODIU1iHBGLQPB67bAT13VUB4TAQ=="
+    "sig": "J6C7fR/vH+MwWBImPi9/EOBbk/gwElH4o14iCTGpe7Wss8Q1+1OBoaURPEZFZs/MpTmPlo0mxGmKQ4WEJFzsCw=="
   }
 }
