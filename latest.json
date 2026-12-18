@@ -1,13 +1,13 @@
 {
-  "version": "1.15.68",
-  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.68/Vaelis-Network-Launcher.exe",
-  "sha256": "ad06d51489b4d027d746bce3e9bbb7ab086cbb65e3f4f0034389632a8ec0c239",
-  "size": 593779300,
-  "notes": "The Level box in the inventory now shows your level as the realm keeps it. Game files still mend themselves when they differ from the realm's.",
+  "version": "1.15.71",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.71/Vaelis-Network-Launcher.exe",
+  "sha256": "6fee792b8cc28a9a2ee33663b4cf73138329ec1b64b602618e798f237e84af08",
+  "size": 593751608,
+  "notes": "The file check can move stray Data files aside, and when Anniversary Edition files are missing it starts plain Skyrim so the Creations download, then restores your mods at the next Play.",
   "publishedAt": "2026-12-18",
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "jOuq9VBSNwTsBRxa/zpWE+I1v2UdiSa2C+pgNxLt4u44kqJqD/wXIWZQW/dtYXWZEbAHdl/eNH2g6YG0ovvhAg=="
+    "sig": "WqZ47+mcyl1/IFpSkBTB4nhfoKp4Yw9M4curFnrB0ya23Kbz11QSRxDO/ime7aoIHz74oXs9NadAO9WPSxjUAw=="
   }
 }
