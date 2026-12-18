@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-08T20:40:00Z",
+  "updatedAt": "2026-12-18T01:02:40Z",
   "requiredGameVersion": "1.6.1170.0",
   "collection": {
     "name": "Vaelis Network Collection",
@@ -32,7 +32,7 @@
       "id": "main",
       "name": "Vaelis",
       "description": "The Vaelis Network realm",
-      "serverIp": "",
+      "serverIp": "192.99.167.142",
       "serverPort": 7777,
       "masterUrl": "https://gateway.skymp.net",
       "serverMasterKey": null,
@@ -47,6 +47,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "gIrqlsuUf7gbQb8260WIQRvEFRpu8WDdFI4DzkazypEzIPReDdkGF4zKhZPDhnq3HUSdT8DyxS3Tn3TL1xwIAw=="
+    "sig": "vXQLiLPPhGvS2kUlKyj65ZgDCfWAgwGxiIjLQc/evpP2TlheoocfQwarFqC1uuA98/0MKo5W07uN30OgrcQyAQ=="
   }
 }
