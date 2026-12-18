@@ -1,13 +1,13 @@
 {
-  "version": "1.15.66",
-  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.66/Vaelis-Network-Launcher.exe",
-  "sha256": "0435cf2bcaad96055d42b3a860b0e8a1dd4a41978cc3b9b72f88ea3bbd17ee40",
-  "size": 593729963,
-  "notes": "Staff tools now come from the realm itself, only for verified staff accounts, checked against the Vaelis signature and each file's checksum. The launcher also talks to the Discord bot at its new home on the realm's own server.",
+  "version": "1.15.67",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.67/Vaelis-Network-Launcher.exe",
+  "sha256": "d1f5d6df878ab6d4cb5c6efd506cb460d88c25431d5d3305201859c26a747097",
+  "size": 593711925,
+  "notes": "Game files now mend themselves: when a file does not match the realm's, the launcher fetches the realm's copy, checks it, replaces yours and carries on to Play. A changed file list is picked up without restarting the launcher.",
   "publishedAt": "2026-12-18",
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "gcDX9PxZ4fFhufaOwPXl6SH1OssdcRS7bpfytQv++tkvedaqXodupa3qpFBM6d6SpFAlLAc7wsbE46wVIirzCQ=="
+    "sig": "hD2FgXBdB/bdNr9ZyAf+IMYyHtAVWFLPXVeOEo3gsMKrk+mhVZpjZ8/zj6dxJiCX1VR1zEgrHVt8+w0pZTOJCg=="
   }
 }
