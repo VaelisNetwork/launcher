@@ -1,13 +1,13 @@
 {
-  "version": "1.15.67",
-  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.67/Vaelis-Network-Launcher.exe",
-  "sha256": "d1f5d6df878ab6d4cb5c6efd506cb460d88c25431d5d3305201859c26a747097",
-  "size": 593711925,
-  "notes": "Game files now mend themselves: when a file does not match the realm's, the launcher fetches the realm's copy, checks it, replaces yours and carries on to Play. A changed file list is picked up without restarting the launcher.",
+  "version": "1.15.68",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.68/Vaelis-Network-Launcher.exe",
+  "sha256": "ad06d51489b4d027d746bce3e9bbb7ab086cbb65e3f4f0034389632a8ec0c239",
+  "size": 593779300,
+  "notes": "The Level box in the inventory now shows your level as the realm keeps it. Game files still mend themselves when they differ from the realm's.",
   "publishedAt": "2026-12-18",
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "hD2FgXBdB/bdNr9ZyAf+IMYyHtAVWFLPXVeOEo3gsMKrk+mhVZpjZ8/zj6dxJiCX1VR1zEgrHVt8+w0pZTOJCg=="
+    "sig": "jOuq9VBSNwTsBRxa/zpWE+I1v2UdiSa2C+pgNxLt4u44kqJqD/wXIWZQW/dtYXWZEbAHdl/eNH2g6YG0ovvhAg=="
   }
 }
