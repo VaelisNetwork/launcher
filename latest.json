@@ -1,13 +1,13 @@
 {
-  "version": "1.15.54",
-  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.54/Vaelis-Network-Launcher.exe",
-  "sha256": "b8e84728ab18e60f48e5b451d3ddd26ed8fa4498b082465316b59e14055bed61",
-  "size": 151915739,
-  "notes": "Community Shaders is required. Let shader compilation finish before entering Vaelis. If you skip it, restart Skyrim and wait for the progress bar to finish. Hall music now starts after loading with Forgotten Vale. The training dummy’s idle rattle is muted while hits remain audible. This update keeps the Aurora Hall and load-order protection.",
-  "publishedAt": "2026-12-16",
+  "version": "1.15.65",
+  "url": "https://github.com/VaelisNetwork/launcher/releases/download/v1.15.65/Vaelis-Network-Launcher.exe",
+  "sha256": "8938b7064a22f17c9010f6c02420799b4f10379fcf0fca7b3dcbeb517e0db5f5",
+  "size": 593716296,
+  "notes": "The realm has a new home on its own server, so it no longer depends on anyone's PC being on. The launcher now carries the realm address: if you typed an address in Settings before, it is replaced automatically. Also in this update: the Great Crossing Hall with balanced lighting, and a 60 FPS graphics preset (shorter shadow, tree and distant-detail ranges) put back at every Play. Your original SkyrimPrefs.ini is kept as SkyrimPrefs.ini.vaelis-before-gfx.",
+  "publishedAt": "2026-12-18",
   "signature": {
     "alg": "ed25519",
     "keyId": "vaelis-1aecc7eda654",
-    "sig": "J6C7fR/vH+MwWBImPi9/EOBbk/gwElH4o14iCTGpe7Wss8Q1+1OBoaURPEZFZs/MpTmPlo0mxGmKQ4WEJFzsCw=="
+    "sig": "t5pshbT2TYsBpHnt4I1qtP5SN+7DMNqGMcFyGRsomjFJ+nVmWWL/67ZisunoDedvU39lPiqXfh9444lljXLOAQ=="
   }
 }
